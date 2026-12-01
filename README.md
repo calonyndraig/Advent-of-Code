@@ -1,0 +1,1 @@
+This repository is just a compilation of my attempts at completing the Advent of Code puzzles found at https://adventofcode.com.  Each year may (or may not) have both a "working" folder and a "clean" folder.  If my plan works out, eventually the "clean" versions of code will be duly commented so that you can see how I did what and where.
